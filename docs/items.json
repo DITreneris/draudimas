@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-11-30T09:00:21+00:00",
+  "generated_at": "2026-11-30T10:00:22+00:00",
   "stats": {
-    "total_items": 232,
+    "total_items": 233,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10675735",
+      "title": "Savanoriškojo sveikatos draudimo paslaugų pirkimas (skelbiama apklausa)",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10675735",
+      "first_seen_at": "2026-11-30T10:00:22.612125+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "30/11/2026 11:51:08",
+      "organization": "Nacionalinė visuomenės sveikatos priežiūros laboratorija (PV)"
+    },
     {
       "pirkimo_id": "10657393",
       "title": "Civilinės atsakomybės draudimo paslaugų pirkimas",
