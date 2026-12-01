@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-01T09:00:22+00:00",
+  "generated_at": "2026-12-01T10:00:22+00:00",
   "stats": {
-    "total_items": 237,
+    "total_items": 238,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10702924",
+      "title": "Darbuotojų nelaimingų atsitikimų draudimas, darbdavio civilinės atsakomybės draudimas",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10702924",
+      "first_seen_at": "2026-12-01T10:00:22.534124+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "01/12/2026 11:52:07",
+      "organization": "Valstybinė maisto ir veterinarijos tarnyba"
+    },
     {
       "pirkimo_id": "10678291",
       "title": "Darbuotojų savanoriško sveikatos draudimo paslaugos",
