@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-02T09:00:23+00:00",
+  "generated_at": "2026-12-02T10:00:23+00:00",
   "stats": {
-    "total_items": 240,
+    "total_items": 241,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10720675",
+      "title": "Įmonės veiklos draudimas 3000000 Eur sumai, 12 mėn. laikotarpiui",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10720675",
+      "first_seen_at": "2026-12-02T10:00:23.262514+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "02/12/2026 11:05:21",
+      "organization": "Savivaldybės įmonė Šiaulių oro uostas (PV)"
+    },
     {
       "pirkimo_id": "10715135",
       "title": "Darbuotojų sveikatos draudimas (supaprastintas atviras konkursas)",
