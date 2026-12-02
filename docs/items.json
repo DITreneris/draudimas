@@ -1,13 +1,31 @@
 {
-  "generated_at": "2026-12-02T07:00:23+00:00",
+  "generated_at": "2026-12-02T08:00:23+00:00",
   "stats": {
-    "total_items": 238,
+    "total_items": 240,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10715135",
+      "title": "Darbuotojų sveikatos draudimas (supaprastintas atviras konkursas)",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10715135",
+      "first_seen_at": "2026-12-02T08:00:23.596444+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "02/12/2026 09:24:32",
+      "organization": "UAB Kauno vandenys (PV)"
+    },
+    {
+      "pirkimo_id": "10712197",
+      "title": "Turto draudimo paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10712197",
+      "first_seen_at": "2026-12-02T08:00:23.584539+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "02/12/2026 09:14:49",
+      "organization": "UAB 'Litesko\" (PV)"
+    },
     {
       "pirkimo_id": "10702924",
       "title": "Darbuotojų nelaimingų atsitikimų draudimas, darbdavio civilinės atsakomybės draudimas",
