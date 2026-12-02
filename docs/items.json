@@ -1,13 +1,31 @@
 {
-  "generated_at": "2026-12-02T14:00:23+00:00",
+  "generated_at": "2026-12-02T15:00:24+00:00",
   "stats": {
-    "total_items": 241,
+    "total_items": 243,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10730897",
+      "title": "Turto draudimo paslaugų pirkimas",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10730897",
+      "first_seen_at": "2026-12-02T15:00:24.268626+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "02/12/2026 16:48:20",
+      "organization": "Valstybinio socialinio draudimo fondo valdyba prie Socialinės apsaugos ir darbo ministerijos"
+    },
+    {
+      "pirkimo_id": "10730141",
+      "title": "Bendrosios civilinės atsakomybės draudimo paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10730141",
+      "first_seen_at": "2026-12-02T15:00:24.260769+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "02/12/2026 16:36:57",
+      "organization": "UAB 'Litesko\" (PV)"
+    },
     {
       "pirkimo_id": "10720675",
       "title": "Įmonės veiklos draudimas 3000000 Eur sumai, 12 mėn. laikotarpiui",
