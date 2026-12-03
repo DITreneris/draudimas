@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-03T15:00:24+00:00",
+  "generated_at": "2026-12-03T16:00:24+00:00",
   "stats": {
-    "total_items": 244,
+    "total_items": 245,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10746029",
+      "title": "AB Klaipėdos valstybinio jūrų uosto direkcijos vadovų ir vadovaujančių asmenų civilinės atsakomybės draudimo paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10746029",
+      "first_seen_at": "2026-12-03T16:00:24.153474+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "03/12/2026 17:19:48",
+      "organization": "Akcinė bendrovė Klaipėdos valstybinio jūrų uosto direkcija (PV)"
+    },
     {
       "pirkimo_id": "10745569",
       "title": "Draudimo tarpininko (brokerio) paslaugos",
