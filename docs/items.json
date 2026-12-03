@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-03T13:00:23+00:00",
+  "generated_at": "2026-12-03T14:00:23+00:00",
   "stats": {
-    "total_items": 243,
+    "total_items": 244,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10745569",
+      "title": "Draudimo tarpininko (brokerio) paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/pmc/viewPmc.do?resourceId=10745569",
+      "first_seen_at": "2026-12-03T14:00:23.460153+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "03/12/2026 15:26:18",
+      "organization": "UAB \"Kauno autobusai\" (PV)"
+    },
     {
       "pirkimo_id": "10730897",
       "title": "Turto draudimo paslaugų pirkimas",
