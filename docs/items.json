@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-04T13:00:22+00:00",
+  "generated_at": "2026-12-04T14:00:24+00:00",
   "stats": {
-    "total_items": 246,
+    "total_items": 247,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10725574",
+      "title": "Valstybinės ligonių kasos prie Sveikatos apsaugos ministerijos civilinės atsakomybės draudimo paslaugos (Skelbiama apklausa)",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10725574",
+      "first_seen_at": "2026-12-04T14:00:24.653546+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "04/12/2026 15:31:58",
+      "organization": "Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos"
+    },
     {
       "pirkimo_id": "10742995",
       "title": "Bendrosios civilinės atsakomybės ir profesinės civilinės atsakomybės draudimas",
