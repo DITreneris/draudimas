@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-04T19:00:23+00:00",
+  "generated_at": "2026-12-07T05:00:24+00:00",
   "stats": {
-    "total_items": 248,
+    "total_items": 249,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10747993",
+      "title": "Turto draudimas",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10747993",
+      "first_seen_at": "2026-12-07T05:00:23.981859+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "07/12/2026 05:11:20",
+      "organization": "LITGRID AB (PV)"
+    },
     {
       "pirkimo_id": "10765967",
       "title": "(975-26) Darbuotojų savanoriško sveikatos draudimo paslaugos",
