@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-08T14:00:22+00:00",
+  "generated_at": "2026-12-08T15:00:25+00:00",
   "stats": {
-    "total_items": 250,
+    "total_items": 251,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10781872",
+      "title": "Savanoriškojo sveikatos draudimo paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10781872",
+      "first_seen_at": "2026-12-08T15:00:25.456421+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "08/12/2026 16:03:20",
+      "organization": "Druskininkų savivaldybės administracija"
+    },
     {
       "pirkimo_id": "10767543",
       "title": "Tarnybinių kelionių organizavimo paslaugų (bilietų, viešbučių, sveikatos draudimo ir kt.) pirkimas",
