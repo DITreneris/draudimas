@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-07T19:00:21+00:00",
+  "generated_at": "2026-12-08T05:00:23+00:00",
   "stats": {
-    "total_items": 249,
+    "total_items": 250,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10767543",
+      "title": "Tarnybinių kelionių organizavimo paslaugų (bilietų, viešbučių, sveikatos draudimo ir kt.) pirkimas",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10767543",
+      "first_seen_at": "2026-12-08T05:00:23.072701+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "08/12/2026 05:12:20",
+      "organization": "Lietuvos Respublikos žemės ūkio ministerija"
+    },
     {
       "pirkimo_id": "10747993",
       "title": "Turto draudimas",
