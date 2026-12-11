@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-11T15:00:22+00:00",
+  "generated_at": "2026-12-11T16:00:22+00:00",
   "stats": {
-    "total_items": 254,
+    "total_items": 255,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10859981",
+      "title": "Sveikatos draudimas",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10859981",
+      "first_seen_at": "2026-12-11T16:00:22.702436+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "11/12/2026 17:24:28",
+      "organization": "Viešojo valdymo agentūra"
+    },
     {
       "pirkimo_id": "10856482",
       "title": "Darbuotojų savanoriško sveikatos draudimo paslaugos",
