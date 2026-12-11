@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-11T12:00:21+00:00",
+  "generated_at": "2026-12-11T13:00:22+00:00",
   "stats": {
-    "total_items": 253,
+    "total_items": 254,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10856482",
+      "title": "Darbuotojų savanoriško sveikatos draudimo paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10856482",
+      "first_seen_at": "2026-12-11T13:00:22.626518+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "11/12/2026 14:24:39",
+      "organization": "Uždaroji akcinė bendrovė \"Šilutės vandenys\" (PV)"
+    },
     {
       "pirkimo_id": "10832936",
       "title": "Darbuotojų sveikatos draudimas (Tarptautinis)",
