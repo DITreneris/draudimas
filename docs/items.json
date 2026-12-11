@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-10T19:00:24+00:00",
+  "generated_at": "2026-12-11T05:00:22+00:00",
   "stats": {
-    "total_items": 252,
+    "total_items": 253,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10832936",
+      "title": "Darbuotojų sveikatos draudimas (Tarptautinis)",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10832936",
+      "first_seen_at": "2026-12-11T05:00:22.865804+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "11/12/2026 05:11:58",
+      "organization": "Akcinė bendrovė Regitra"
+    },
     {
       "pirkimo_id": "10831331",
       "title": "Draudimo paslaugos",
