@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-14T14:00:22+00:00",
+  "generated_at": "2026-12-14T15:00:23+00:00",
   "stats": {
-    "total_items": 255,
+    "total_items": 256,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10879993",
+      "title": "Draudimo paslaugos (studentų apdraudimas) (Supaprastintas atviras konkursas)",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10879993",
+      "first_seen_at": "2026-12-14T15:00:23.128894+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "14/12/2026 16:20:56",
+      "organization": "Vytauto Didžiojo universitetas (PV)"
+    },
     {
       "pirkimo_id": "10859981",
       "title": "Sveikatos draudimas",
