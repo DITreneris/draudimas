@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-15T13:00:22+00:00",
+  "generated_at": "2026-12-15T14:00:23+00:00",
   "stats": {
-    "total_items": 256,
+    "total_items": 257,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10878848",
+      "title": "Ilgalaikio turto draudimas",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10878848",
+      "first_seen_at": "2026-12-15T14:00:23.305501+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "15/12/2026 15:16:29",
+      "organization": "Uždaroji akcinė bendrovė „Anykščių vandenys“ PV"
+    },
     {
       "pirkimo_id": "10879993",
       "title": "Draudimo paslaugos (studentų apdraudimas) (Supaprastintas atviras konkursas)",
