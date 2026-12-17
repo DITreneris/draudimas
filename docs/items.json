@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-17T07:00:24+00:00",
+  "generated_at": "2026-12-17T08:00:23+00:00",
   "stats": {
-    "total_items": 258,
+    "total_items": 259,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10922789",
+      "title": "Turto draudimo paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10922789",
+      "first_seen_at": "2026-12-17T08:00:23.055652+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "17/12/2026 09:07:13",
+      "organization": "UAB Marijampolės apskrities atliekų tvarkymo centras"
+    },
     {
       "pirkimo_id": "10889309",
       "title": "Nekilnojamojo turto draudimo paslaugos (supaprastintas atviras konkursas )",
