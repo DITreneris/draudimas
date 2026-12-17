@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-17T09:00:22+00:00",
+  "generated_at": "2026-12-17T10:00:23+00:00",
   "stats": {
-    "total_items": 259,
+    "total_items": 260,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10934877",
+      "title": "Direktorių ir vadovų civilinės atsakomybės draudimas",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10934877",
+      "first_seen_at": "2026-12-17T10:00:23.236155+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "17/12/2026 11:45:22",
+      "organization": "AB „Miesto gijos“ (PV)"
+    },
     {
       "pirkimo_id": "10922789",
       "title": "Turto draudimo paslaugos",
