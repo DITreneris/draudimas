@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-17T13:00:23+00:00",
+  "generated_at": "2026-12-17T14:00:24+00:00",
   "stats": {
-    "total_items": 260,
+    "total_items": 261,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10929847",
+      "title": "Motorinių transporto priemonių draudimo paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/pmc/viewPmc.do?resourceId=10929847",
+      "first_seen_at": "2026-12-17T14:00:24.010949+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "17/12/2026 15:28:49",
+      "organization": "Kelmės rajono savivaldybės administracija"
+    },
     {
       "pirkimo_id": "10934877",
       "title": "Direktorių ir vadovų civilinės atsakomybės draudimas",
