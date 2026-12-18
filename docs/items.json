@@ -1,13 +1,31 @@
 {
-  "generated_at": "2026-12-17T19:00:23+00:00",
+  "generated_at": "2026-12-18T05:00:26+00:00",
   "stats": {
-    "total_items": 261,
+    "total_items": 263,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10938281",
+      "title": "Draudimo tarpininko (brokerio) paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10938281",
+      "first_seen_at": "2026-12-18T05:00:26.411278+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "18/12/2026 05:12:46",
+      "organization": "UAB \"Kauno autobusai\" (PV)"
+    },
+    {
+      "pirkimo_id": "10926905",
+      "title": "(PU-16049/26) Bendros civilinės atsakomybės draudimo paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10926905",
+      "first_seen_at": "2026-12-18T05:00:26.391274+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "18/12/2026 05:11:21",
+      "organization": "AB „Kelių priežiūra“ (PV)"
+    },
     {
       "pirkimo_id": "10929847",
       "title": "Motorinių transporto priemonių draudimo paslaugos",
