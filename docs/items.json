@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-18T19:00:22+00:00",
+  "generated_at": "2026-12-21T05:00:28+00:00",
   "stats": {
-    "total_items": 263,
+    "total_items": 264,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "10635215",
+      "title": "Draudžiamųjų privalomuoju sveikatos draudimo registro (DPSDR) priežiūros ir plėtros paslaugos",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=10635215",
+      "first_seen_at": "2026-12-21T05:00:27.941016+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "21/12/2026 05:31:46",
+      "organization": "Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos"
+    },
     {
       "pirkimo_id": "10938281",
       "title": "Draudimo tarpininko (brokerio) paslaugos",
