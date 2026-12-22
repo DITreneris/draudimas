@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-22T13:00:23+00:00",
+  "generated_at": "2026-12-22T14:00:26+00:00",
   "stats": {
-    "total_items": 264,
+    "total_items": 265,
     "keywords": [
       "draudim",
       "kasko"
     ]
   },
   "items": [
+    {
+      "pirkimo_id": "11001452",
+      "title": "Asmenų civilinės atsakomybės draudimas (skelbiama apklausa) (KARTOJAMAS 6 KARTĄ)",
+      "url": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=11001452",
+      "first_seen_at": "2026-12-22T14:00:25.930985+00:00",
+      "keyword_first_seen": "draudim",
+      "published_at": "22/12/2026 15:51:14",
+      "organization": "Kauno rajono savivaldybės administracija"
+    },
     {
       "pirkimo_id": "10635215",
       "title": "Draudžiamųjų privalomuoju sveikatos draudimo registro (DPSDR) priežiūros ir plėtros paslaugos",
